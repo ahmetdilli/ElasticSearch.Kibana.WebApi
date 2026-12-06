@@ -1,0 +1,6 @@
+@ElasticSearch.Kibana.WebApi_HostAddress = http://localhost:5009
+
+GET {{ElasticSearch.Kibana.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
