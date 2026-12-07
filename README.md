@@ -12,7 +12,7 @@ Elasticsearch üzerinde ürün verilerinin yönetilmesini saðlayan, ASP.NET Core .NE
 - Mevcut ürünü günceller.
 - Ürünü siler.
 - `Bogus` kullanarak istenen sayýda sahte ürün oluþturur.
-- Swagger/OpenAPI arayüzü saðlar.
+- Swagger/OpenAPI arayüzü saðlar. 
 
 ## Teknolojiler ve NuGet Paketleri
 
